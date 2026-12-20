@@ -1,5 +1,5 @@
 /* Ledger（iPhone PWA版）Service Worker。
-   build-pwa.mjs が 53d21d1ee7 と ["./","./index.html","./app.5aa10a5841.js","./app.c5fe4502b1.css","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/apple-touch-icon.png","./icons/favicon-64.png","./icons/icon-maskable-512.png"] を差し込んで
+   build-pwa.mjs が f314e575cb と ["./","./index.html","./app.4aee00f80e.js","./app.17d1435f1f.css","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/apple-touch-icon.png","./icons/favicon-64.png","./icons/icon-maskable-512.png"] を差し込んで
    sw.js として出力する。
 
    - アプリ本体: ビルドごとにファイル名へハッシュが入るため、
@@ -9,10 +9,10 @@
    - machines.json（機種リスト）: Network First。オンライン時は必ず
      GitHub の最新を取り、オフライン時のみキャッシュを使う。 */
 
-const CACHE_VERSION = "53d21d1ee7";
+const CACHE_VERSION = "f314e575cb";
 const APP_CACHE = `ledger-app-${CACHE_VERSION}`;
 const MACHINES_CACHE = "ledger-machines-v1";
-const PRECACHE_URLS = ["./","./index.html","./app.5aa10a5841.js","./app.c5fe4502b1.css","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/apple-touch-icon.png","./icons/favicon-64.png","./icons/icon-maskable-512.png"];
+const PRECACHE_URLS = ["./","./index.html","./app.4aee00f80e.js","./app.17d1435f1f.css","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/apple-touch-icon.png","./icons/favicon-64.png","./icons/icon-maskable-512.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
